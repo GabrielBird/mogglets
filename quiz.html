@@ -10,4 +10,4 @@ function show(f){const n=P.length;if(n==Q.length)return done();$('q').hidden=fal
 // most picks wins; on a tie, the tied cat picked most recently
 function win(P){const c=k=>P.filter(x=>x==k).length,m=Math.max(...P.map(c));return[...P].reverse().find(k=>c(k)==m)}
 function done(){const k=win(P);$('q').hidden=true;$('res').hidden=false;$('face').src='img/cats/'+k+'.svg';$('you').textContent='You’re '+N[k]+'!';$('why').textContent=R[k];$('mask').href='print/'+k+'-colour.pdf';$('col').href='colour.html#'+k;$('you').focus()}
-$('back').onclick=()=>{P.pop();show(1)};$('again').onclick=()=>{P=[];show(1)};show()</script></body></html>
+$('back').onclick=()=>{P.pop();show(1)};$('again').onclick=()=>{P=[];show(1)};show()</script><script src="silly.js"></script></body></html>
